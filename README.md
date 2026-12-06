@@ -7,7 +7,7 @@ TSIS #01 (vibe-coded personal website).
 - **Live site (HTTPS):** https://ChalakHatef.freedev.app
 - **Repository:** https://github.com/Hatef0/personal-website
 - **Launch date:** 2026-12-06
-- **Final commit:** [COMMIT ID]
+- **Final commit:** 443bf11863295e630667f8ee8f1e49dcd1ba51ce
 
 ## Scope
 
