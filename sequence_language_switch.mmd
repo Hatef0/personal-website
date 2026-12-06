@@ -1,0 +1,17 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant A as app.v3.js
+  participant T as i18n.v3.js (T object)
+  V->>B: Opens site (optionally ?lang=kk)
+  B->>A: Script runs
+  A->>A: Read ?lang, else localStorage, else "en"
+  A->>T: Get dictionary T[lang]
+  T-->>A: Strings for this language
+  A->>B: Fill data-i18n text, alt text, title, meta description
+  A->>B: Set html lang and dir (rtl for fa)
+  A->>B: Update aria-pressed on language buttons
+  A->>B: Save choice in localStorage
+  V->>B: Clicks another language button
+  B->>A: click event
+  A->>B: Repeat fill / lang / dir / save

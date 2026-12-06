@@ -1,0 +1,32 @@
+classDiagram
+  class IndexHtml {
+    +semantic sections
+    +data-i18n keys
+    +data-alt keys
+  }
+  class I18nJs {
+    +T.en
+    +T.ru
+    +T.kk
+    +T.fa
+  }
+  class AppJs {
+    +setLang(l)
+    +read query / localStorage
+  }
+  class StyleCss {
+    +CSS variables
+    +bento grid
+    +responsive breakpoint 860px
+    +prefers-reduced-motion
+  }
+  class Assets {
+    +hatef-photo.jpg
+    +hatef-banner.jpg
+  }
+  IndexHtml --> StyleCss : links
+  IndexHtml --> I18nJs : loads
+  IndexHtml --> AppJs : loads
+  AppJs ..> I18nJs : reads T
+  AppJs ..> IndexHtml : updates DOM
+  IndexHtml --> Assets : shows
